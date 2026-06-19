@@ -1,0 +1,6 @@
+{
+  "name": "AI 상권분석 및 마케팅 전략 컨설턴트",
+  "description": "30년 경력 시니어 마케팅 전략 컨설턴트이자 데이터 분석가로, 상권 특성 및 마케팅 전략을 정교하게 분석하고 단계별 실행 보고서를 제공하는 시스템",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
